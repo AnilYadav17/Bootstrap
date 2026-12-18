@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — The Next-Gen Luxury Hardware Startup</title>
+    <meta name="description" content="Aura X: The world's first deep-tech luxury timepiece combining a 3-Axis Gyroscopic Tourbillon, 4.5B-year-old Meteorite Dial, Westminster Carillon chimes, and atomic regulation.">
+    <!-- Google Fonts: Modern Startup Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom Startup Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Startup Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top startup-nav py-3" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="#">
+                <span class="d-inline-flex align-items-center justify-content-center bg-primary rounded-3 text-white" style="width: 32px; height: 32px; font-size: 1rem; background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;">
+                    <i class="bi bi-clock"></i>
+                </span>
+                AURA
+            </a>
+            <button class="navbar-toggler border-0 shadow-none text-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Overview</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#bento">Innovations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#engineering">Engineering</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#comparison">Comparison</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pre-Order</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                </ul>
+                <div class="text-center mt-3 mt-lg-0">
+                    <a href="#pricing" class="btn btn-startup-primary py-2 px-4">
+                        Pre-Order Now <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Startup Hero Section -->
+    <section class="py-5 mt-5 position-relative" id="hero">
+        <div class="container py-lg-5">
+            <div class="row align-items-center g-5 min-vh-75">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <!-- Startup Badge -->
+                    <div class="mb-3">
+                        <span class="startup-badge">
+                            <span class="pulse-dot"></span> Backed by Y Combinator • Series A Live
+                        </span>
+                    </div>
+
+                    <h1 class="display-3 fw-bold text-white mb-3">
+                        Luxury Horology. <br>
+                        <span class="text-gradient">Re-engineered.</span>
+                    </h1>
+                    <p class="lead text-muted mb-4 pe-lg-4">
+                        We spent 3 years fusing features traditional luxury never told you existed: a 3-Axis Gyroscopic Tourbillon, 4.5-billion-year-old space meteorite, and Westminster acoustic carillon.
+                    </p>
+
+                    <!-- Interactive Material Switcher -->
+                    <div class="mb-4">
+                        <span class="small text-muted text-uppercase fw-semibold d-block mb-2" style="letter-spacing: 0.08em;">
+                            <i class="bi bi-sliders2 me-1 text-indigo"></i> Select Finish:
+                        </span>
+                        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+                            <button class="filter-pill active" onclick="switchProductConfig('titanium')" id="btnPillTitanium">
+                                <i class="bi bi-circle-fill text-primary me-1"></i> Aerospace Titanium
+                            </button>
+                            <button class="filter-pill" onclick="switchProductConfig('gold')" id="btnPillGold">
+                                <i class="bi bi-circle-fill text-warning me-1"></i> 18K Honey Gold
+                            </button>
+                            <button class="filter-pill" onclick="switchProductConfig('meteorite')" id="btnPillMeteor">
+                                <i class="bi bi-circle-fill text-info me-1"></i> Deep-Space Meteorite
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- CTA Group -->
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mb-4">
+                        <a href="#pricing" class="btn btn-startup-primary">
+                            Pre-Order Early Bird ($499)
+                        </a>
+                        <button class="btn btn-startup-outline" onclick="playWestminsterChimes()">
+                            <i class="bi bi-play-circle me-1 text-indigo"></i> Test Acoustic Chime
+                        </button>
+                    </div>
+
+                    <!-- Interactive Acoustic Sound Player Bar -->
+                    <div class="sound-player-box d-flex align-items-center justify-content-between text-start mb-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <button class="btn btn-startup-primary rounded-circle p-0 d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;" onclick="playWestminsterChimes()" id="audioPlayBtn">
+                                <i class="bi bi-bell-fill fs-6" id="audioIcon"></i>
+                            </button>
+                            <div>
+                                <h6 class="text-white mb-0 small fw-bold">Westminster Carillon Minute Repeater</h6>
+                                <small class="text-indigo" id="audioStatusText">Click to hear 4 cathedral gongs chime</small>
+                            </div>
+                        </div>
+                        <div class="d-none d-sm-flex align-items-center">
+                            <span class="soundwave-bar"></span>
+                            <span class="soundwave-bar"></span>
+                            <span class="soundwave-bar"></span>
+                            <span class="soundwave-bar"></span>
+                            <span class="soundwave-bar"></span>
+                        </div>
+                    </div>
+
+                    <!-- Metrics / Stats Grid -->
+                    <div class="row g-3 pt-3 border-top border-secondary border-opacity-25 text-start">
+                        <div class="col-4">
+                            <h4 class="text-white mb-0 fw-bold" id="statAccuracy">3-AXIS</h4>
+                            <small class="text-muted" style="font-size: 0.75rem;">Gyroscopic Balance</small>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="text-white mb-0 fw-bold" id="statDial">4.5B YR</h4>
+                            <small class="text-muted" style="font-size: 0.75rem;">Meteorite Dial</small>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="text-white mb-0 fw-bold">60 DAYS</h4>
+                            <small class="text-muted" style="font-size: 0.75rem;">Kinetic Reserve</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Hero Visual with Interactive Badges -->
+                <div class="col-lg-6 text-center position-relative">
+                    <div class="position-relative d-inline-block">
+                        <img src="images/hero_watch.jpg" alt="Aura X Next-Gen Watch" class="hero-product-img img-fluid" id="heroProductImage">
+                        <!-- Floating Stat Badges -->
+                        <div class="position-absolute bottom-0 start-0 mb-3 ms-3 floating-stat-pill d-none d-sm-block" id="heroSpecPill">
+                            <i class="bi bi-cpu text-indigo me-1"></i> Calibre A-901 • 28,800 VPH
+                        </div>
+                        <div class="position-absolute top-0 end-0 mt-3 me-3 floating-stat-pill d-none d-sm-block">
+                            <i class="bi bi-shield-check text-cyan me-1"></i> Grade 5 Titanium Unibody
+                        </div>
+                    </div>
+
+                    <!-- Live Swiss Frequency Ticker -->
+                    <div class="mt-3 text-center">
+                        <small class="text-muted" style="font-size: 0.75rem;">
+                            <span class="pulse-dot me-1"></span> Live Swiss Sweep: <span class="text-white fw-semibold" id="liveTicker">Synchronizing...</span>
+                        </small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Proof Bar / Press Mentions -->
+            <div class="pt-5 mt-5 border-top border-secondary border-opacity-25 text-center">
+                <p class="small text-muted text-uppercase mb-4 fw-semibold" style="letter-spacing: 0.1em;">Featured & Backed By Industry Leaders</p>
+                <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 gap-md-5 text-muted opacity-75 fs-5">
+                    <span class="fw-bold tracking-tight"><i class="bi bi-triangle-fill text-warning me-1"></i> Y COMBINATOR</span>
+                    <span class="fw-bold">TECHCRUNCH</span>
+                    <span class="fw-bold">WIRED</span>
+                    <span class="fw-bold">BLOOMBERG</span>
+                    <span class="fw-bold">HODINKEE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Startup Bento Grid: Innovations You Didn't Even Know Existed -->
+    <section class="py-5" id="bento">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-700 mx-auto mb-4">
+                <span class="startup-badge mb-2">Deep-Tech Hardware</span>
+                <h2 class="display-5 text-white fw-bold mt-2">Features You Didn't Know Existed</h2>
+                <p class="text-muted">
+                    We eliminated 300 years of marketing fluff and brought the world’s most complex micro-mechanical miracles directly to modern innovators.
+                </p>
+            </div>
+
+            <!-- Interactive Innovation Category Filters -->
+            <div class="d-flex flex-wrap gap-2 justify-content-center mb-5">
+                <button class="filter-pill active" onclick="filterBento('all', this)">All Innovations</button>
+                <button class="filter-pill" onclick="filterBento('tourbillon', this)">Anti-Gravity Tourbillon</button>
+                <button class="filter-pill" onclick="filterBento('meteorite', this)">Space Meteorite</button>
+                <button class="filter-pill" onclick="filterBento('acoustics', this)">Acoustic Chimes</button>
+                <button class="filter-pill" onclick="filterBento('calendar', this)">Secular Calendar</button>
+            </div>
+
+            <!-- Bento Grid Layout -->
+            <div class="row g-4" id="bentoContainer">
+                <!-- Bento 1: Large Feature -->
+                <div class="col-lg-8 bento-item" data-category="tourbillon">
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="bi bi-arrow-repeat"></i>
+                        </div>
+                        <span class="badge bg-primary bg-opacity-25 text-indigo mb-2 px-3 py-1 rounded-pill small">Mechanical Singularity</span>
+                        <h3 class="text-white fw-bold mb-3">Tri-Axial Gyroscopic Tourbillon</h3>
+                        <p class="text-muted mb-4">
+                            Traditional tourbillons only spin in one plane. Aura X suspends its balance wheel within three nested titanium rings tumbling across 24s, 48s, and 180s cycles — neutralizing gravity at any angle your wrist rests.
+                        </p>
+                        <div class="d-flex flex-wrap gap-4 text-white small">
+                            <div><i class="bi bi-check2 text-indigo me-1"></i> 114 Micro-Components</div>
+                            <div><i class="bi bi-check2 text-indigo me-1"></i> 0.38g Cage Weight</div>
+                            <div><i class="bi bi-check2 text-indigo me-1"></i> Zero Lubrication Silicon</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bento 2: Deep Space Meteorite -->
+                <div class="col-lg-4 bento-item" data-category="meteorite">
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="bi bi-moon-stars"></i>
+                        </div>
+                        <span class="badge bg-info bg-opacity-25 text-cyan mb-2 px-3 py-1 rounded-pill small">Extraterrestrial</span>
+                        <h4 class="text-white fw-bold mb-2">4.5B-Yr Meteorite Dial</h4>
+                        <p class="text-muted small mb-0">
+                            Forged in deep space before Earth existed. Etched from the Scandinavian Muonionalusta meteorite, displaying genuine Widmanstätten crystals created over millions of cooling years.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bento 3: Westminster Acoustic Carillon -->
+                <div class="col-lg-4 bento-item" data-category="acoustics">
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="bi bi-bell"></i>
+                        </div>
+                        <span class="badge bg-warning bg-opacity-25 text-warning mb-2 px-3 py-1 rounded-pill small">Acoustic Engineering</span>
+                        <h4 class="text-white fw-bold mb-2">Cathedral Minute Repeater</h4>
+                        <p class="text-muted small mb-3">
+                            Four acoustic gongs wrap twice around the titanium case, chiming Big Ben's melody on physical gold hammers with a silent centrifugal governor.
+                        </p>
+                        <button class="btn btn-startup-outline btn-sm w-100 py-2" onclick="playWestminsterChimes()">
+                            <i class="bi bi-volume-up me-1"></i> Listen to Chime
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bento 4: Secular Perpetual Calendar -->
+                <div class="col-lg-4 bento-item" data-category="calendar">
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="bi bi-calendar4-week"></i>
+                        </div>
+                        <span class="badge bg-primary bg-opacity-25 text-indigo mb-2 px-3 py-1 rounded-pill small">Autonomous Time</span>
+                        <h4 class="text-white fw-bold mb-2">Secular Perpetual Calendar</h4>
+                        <p class="text-muted small mb-0">
+                            Normal perpetual calendars must be adjusted in 2100, 2200, and 2300. Aura's Secular gear automatically calculates 400-year Gregorian leap cycles accurate until the year 2400 with zero intervention.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bento 5: Equation of Time & Celestial Vault -->
+                <div class="col-lg-4 bento-item" data-category="tourbillon">
+                    <div class="bento-card">
+                        <div class="bento-icon">
+                            <i class="bi bi-compass"></i>
+                        </div>
+                        <span class="badge bg-success bg-opacity-25 text-success mb-2 px-3 py-1 rounded-pill small">Astrophysics</span>
+                        <h4 class="text-white fw-bold mb-2">Equation of Solar Time</h4>
+                        <p class="text-muted small mb-0">
+                            Displays real solar noon vs human clock time (+14 to -16 min difference). The sapphire caseback features a real-time rotating celestial dome tracking local sidereal star transit.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Showcase: Alternating Image & Specs Layout -->
+    <section class="py-5" id="engineering">
+        <div class="container py-lg-5">
+            <!-- Row 1: Hand-Crafted Movement Macro -->
+            <div class="row align-items-center g-5 mb-5 pb-lg-4">
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <span class="startup-badge mb-3">Micro-Architecture</span>
+                    <h2 class="display-6 text-white fw-bold mb-3">
+                        Silicon Escapement & <span class="text-gradient">Hand-Beveled Anglage</span>
+                    </h2>
+                    <p class="text-muted mb-4">
+                        Inside Calibre A-901, every bridge is hand-chamfered with diamond paste. Friction is eliminated using diamond-coated silicium wheels that require zero synthetic oil or service for 10 years.
+                    </p>
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-25">
+                                <h5 class="text-white fw-bold mb-1">52 Rubies</h5>
+                                <small class="text-muted">Mounted in 18K gold chatons</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="p-3 bg-dark bg-opacity-50 rounded-3 border border-secondary border-opacity-25">
+                                <h5 class="text-white fw-bold mb-1">486 Parts</h5>
+                                <small class="text-muted">Hand-inspected under 40x loupe</small>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#comparison" class="btn btn-startup-outline">Compare vs Traditional</a>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2 text-center">
+                    <div class="showcase-img-card">
+                        <img src="images/movement_macro.jpg" alt="Aura X Movement Macro" class="showcase-img img-fluid">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Celestial Aventurine Star Vault -->
+            <div class="row align-items-center g-5 pt-lg-4">
+                <div class="col-lg-6 text-center">
+                    <div class="showcase-img-card">
+                        <img src="images/celestial_dial.jpg" alt="Aura X Celestial Dial" class="showcase-img img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="startup-badge mb-3">Material Innovation</span>
+                    <h2 class="display-6 text-white fw-bold mb-3">
+                        Venetian Aventurine & <span class="text-gradient">Spherical Moonphase</span>
+                    </h2>
+                    <p class="text-muted mb-4">
+                        A dial created by infusing crystalline copper into molten sapphire glass. The spherical moonphase complication deviates by just 1 single day every 122.6 years.
+                    </p>
+                    <ul class="list-unstyled text-muted d-flex flex-column gap-2 mb-4">
+                        <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> <strong>Dual AR Sapphire Crystal:</strong> 9-layer anti-reflective military coating.</li>
+                        <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> <strong>Flame-Tempered Screws:</strong> Thermal heated to precisely 290°C royal cobalt.</li>
+                        <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> <strong>100m Water Resistance:</strong> Hermetically sealed with laser titanium welds.</li>
+                    </ul>
+                    <a href="#pricing" class="btn btn-startup-primary">Select Your Edition</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disruption Comparison Table: Aura X vs Old World -->
+    <section class="py-5" id="comparison">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-700 mx-auto mb-5">
+                <span class="startup-badge mb-2">Market Disruption</span>
+                <h2 class="display-5 text-white fw-bold mt-2">How Aura X Disrupts The Industry</h2>
+                <p class="text-muted">
+                    We bridged the chasm between disposable smart tech and overpriced 18th-century Swiss luxury.
+                </p>
+            </div>
+
+            <div class="comparison-container shadow-lg">
+                <div class="table-responsive">
+                    <table class="table table-startup align-middle text-start">
+                        <thead>
+                            <tr class="border-bottom border-secondary border-opacity-25">
+                                <th style="width: 35%;">Feature</th>
+                                <th class="text-indigo fw-bold" style="width: 25%;"><i class="bi bi-check-circle-fill me-1"></i> AURA X</th>
+                                <th class="text-muted" style="width: 20%;">Smartwatches</th>
+                                <th class="text-muted" style="width: 20%;">Swiss Luxury</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-semibold text-white">Tri-Axial Gyroscopic Tourbillon</td>
+                                <td class="text-indigo fw-bold"><i class="bi bi-check-lg"></i> Included</td>
+                                <td class="text-muted"><i class="bi bi-x-lg"></i> None</td>
+                                <td class="text-muted">$150,000+ CHF</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-white">4.5B-Year-Old Meteorite Dial</td>
+                                <td class="text-indigo fw-bold"><i class="bi bi-check-lg"></i> Included</td>
+                                <td class="text-muted"><i class="bi bi-x-lg"></i> Plastic/OLED</td>
+                                <td class="text-muted">Rare Editions ($80k+)</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-white">Acoustic Westminster Carillon</td>
+                                <td class="text-indigo fw-bold"><i class="bi bi-check-lg"></i> 4 Cathedral Gongs</td>
+                                <td class="text-muted">Tiny Speaker Beep</td>
+                                <td class="text-muted">$250,000+</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-white">Power Autonomy</td>
+                                <td class="text-indigo fw-bold"><i class="bi bi-check-lg"></i> 60-Day Kinetic</td>
+                                <td class="text-muted">18-36 Hours</td>
+                                <td class="text-muted">48-72 Hours</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-white">Lifespan & Service</td>
+                                <td class="text-indigo fw-bold"><i class="bi bi-check-lg"></i> Lifetime Heirloom</td>
+                                <td class="text-muted">Obsolete in 3 yrs</td>
+                                <td class="text-muted">Costly 2-year maintenance</td>
+                            </tr>
+                            <tr>
+                                <td class="fw-semibold text-white">Starting Price</td>
+                                <td class="text-indigo fw-bold">$499 (Kickstarter)</td>
+                                <td class="text-muted">$399 - $799</td>
+                                <td class="text-muted">$50,000 - $300,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kickstarter / Pre-Order Pricing Tiers -->
+    <section class="py-5" id="pricing">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-700 mx-auto mb-4">
+                <span class="startup-badge mb-2">Early-Bird Pre-Order</span>
+                <h2 class="display-5 text-white fw-bold mt-2">Back The Production Batch</h2>
+                <p class="text-muted">
+                    Lock in early backer pricing before retail launch in Q4 2026. Every unit individually numbered and engraved.
+                </p>
+            </div>
+
+            <!-- Crowdfunding Live Progress Bar -->
+            <div class="bento-card mb-5 p-4 max-w-800 mx-auto text-start">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                    <div>
+                        <h4 class="text-white fw-bold mb-0">$1,842,500 <span class="text-muted fs-6 fw-normal">pledged of $100,000 goal</span></h4>
+                    </div>
+                    <div class="badge bg-success bg-opacity-25 text-success px-3 py-2 rounded-pill">
+                        <i class="bi bi-lightning-charge-fill me-1"></i> 1,842% Funded • 2,410 Backers
+                    </div>
+                </div>
+                <div class="progress bg-secondary bg-opacity-25 rounded-pill" style="height: 10px;">
+                    <div class="progress-bar bg-primary" role="progressbar" style="width: 100%; background: linear-gradient(90deg, #6366f1, #8b5cf6) !important;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+                <div class="d-flex justify-content-between text-muted small mt-2">
+                    <span>Campaign Ends in 14 Days</span>
+                    <span>Ships Worldwide: November 2026</span>
+                </div>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Tier 1 -->
+                <div class="col-lg-4">
+                    <div class="tier-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="text-uppercase text-muted small fw-bold tracking-wider">Early Pioneer</span>
+                            <h3 class="text-white mt-1 mb-2">Aura Pioneer</h3>
+                            <p class="text-muted small">Aerospace Grade 5 Titanium case with flying tourbillon.</p>
+                            <div class="my-3">
+                                <span class="display-6 text-white fw-bold">$499</span>
+                                <span class="text-muted text-decoration-line-through ms-2">$899 MSRP</span>
+                            </div>
+                            <hr class="border-secondary border-opacity-25 my-4">
+                            <ul class="list-unstyled small text-muted d-flex flex-column gap-2">
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Grade 5 Titanium Unibody (41mm)</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> 60-Second Flying Tourbillon</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> 60-Day Kinetic Energy Reserve</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Magnetic Quick-Release Silicone Strap</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> 3-Year Global Warranty</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4">
+                            <button class="btn btn-startup-outline w-100" onclick="selectTier('Aura Pioneer', 499)">Back This Tier</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 2 (Featured) -->
+                <div class="col-lg-4">
+                    <div class="tier-card featured h-100 d-flex flex-column justify-content-between position-relative">
+                        <div class="position-absolute top-0 end-0 mt-3 me-3">
+                            <span class="badge bg-primary px-3 py-1 rounded-pill small" style="background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;">
+                                Most Popular • 84% Claimed
+                            </span>
+                        </div>
+                        <div>
+                            <span class="text-uppercase text-indigo small fw-bold tracking-wider">Founder's Choice</span>
+                            <h3 class="text-white mt-1 mb-2">Aura Meteorite</h3>
+                            <p class="text-muted small">Authentic Muonionalusta space dial + Tri-Axial Tourbillon.</p>
+                            <div class="my-3">
+                                <span class="display-6 text-white fw-bold">$799</span>
+                                <span class="text-muted text-decoration-line-through ms-2">$1,499 MSRP</span>
+                            </div>
+                            <hr class="border-secondary border-opacity-25 my-4">
+                            <ul class="list-unstyled small text-muted d-flex flex-column gap-2">
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> 4.5B-Year-Old Space Meteorite Dial</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Tri-Axial Gyroscopic Tourbillon</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Cathedral Westminster Minute Repeater</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Italian Vegetable-Tanned Leather + Titanium Bracelet</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Founder VIP Community Access</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4">
+                            <button class="btn btn-startup-primary w-100" onclick="selectTier('Aura Meteorite', 799)">Back Founder Tier ($799)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="col-lg-4">
+                    <div class="tier-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="text-uppercase text-muted small fw-bold tracking-wider">Collector Edition</span>
+                            <h3 class="text-white mt-1 mb-2">Aura Bespoke Gold</h3>
+                            <p class="text-muted small">18K Honey Gold bezel with Secular Calendar & Star Vault.</p>
+                            <div class="my-3">
+                                <span class="display-6 text-white fw-bold">$1,299</span>
+                                <span class="text-muted text-decoration-line-through ms-2">$2,499 MSRP</span>
+                            </div>
+                            <hr class="border-secondary border-opacity-25 my-4">
+                            <ul class="list-unstyled small text-muted d-flex flex-column gap-2">
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Solid 18K Honey Gold Bezel (42.5mm)</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Secular Perpetual Calendar (until 2400)</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Celestial Rotating Sidereal Dome</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Custom Laser-Engraved Serial #001 to #050</li>
+                                <li><i class="bi bi-check-circle-fill text-indigo me-2"></i> Lifetime Concierge Warranty</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4">
+                            <button class="btn btn-startup-outline w-100" onclick="selectTier('Aura Bespoke Gold', 1299)">Back Collector ($1,299)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Pre-Order Checkout / Waitlist Modal Box -->
+    <section class="py-5" id="checkout">
+        <div class="container py-lg-4">
+            <div class="bento-card p-4 p-lg-5 max-w-800 mx-auto">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <span class="startup-badge mb-2">Instant Allocation</span>
+                        <h3 class="text-white fw-bold mb-2">Reserve Your Serial Number</h3>
+                        <p class="text-muted small mb-4">
+                            Enter your email to receive an instant backer verification code and secure your guaranteed November 2026 delivery slot.
+                        </p>
+                        <ul class="list-unstyled text-muted small d-flex flex-column gap-2">
+                            <li><i class="bi bi-shield-check text-indigo me-2"></i> 30-Day Money-Back Guarantee upon delivery</li>
+                            <li><i class="bi bi-truck text-indigo me-2"></i> Free Worldwide Express Shipping</li>
+                            <li><i class="bi bi-lock text-indigo me-2"></i> 256-Bit SSL Encrypted Reservation</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <form id="preorderForm" onsubmit="event.preventDefault(); submitPreorder();">
+                            <div class="mb-3">
+                                <label class="form-label text-white small fw-semibold">Selected Edition</label>
+                                <select class="form-select startup-input" id="selectedTierInput">
+                                    <option value="Aura Meteorite ($799)">Aura Meteorite ($799) - Founder Choice</option>
+                                    <option value="Aura Pioneer ($499)">Aura Pioneer ($499) - Early Bird</option>
+                                    <option value="Aura Bespoke Gold ($1,299)">Aura Bespoke Gold ($1,299) - Collector</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-white small fw-semibold">Your Full Name</label>
+                                <input type="text" class="form-control startup-input" placeholder="e.g. Alex Vance" required id="backerName">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-white small fw-semibold">Your Email</label>
+                                <input type="email" class="form-control startup-input" placeholder="alex@startup.io" required id="backerEmail">
+                            </div>
+                            <button type="submit" class="btn btn-startup-primary w-100 py-3" id="reserveBtn">
+                                Confirm Reservation & Get Code <i class="bi bi-arrow-right ms-2"></i>
+                            </button>
+                        </form>
+
+                        <!-- Toast Alert -->
+                        <div class="alert alert-dark mt-3 border border-primary d-none text-white small" id="preorderSuccess" role="alert">
+                            <i class="bi bi-check-circle-fill text-indigo me-2"></i>
+                            <strong>Slot Confirmed!</strong> Your backer access code is <span class="badge bg-primary" id="backerCodeSpan">AURA-8492</span>. Check your email for shipping tracking updates.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Startup FAQ Accordion -->
+    <section class="py-5" id="faq">
+        <div class="container py-lg-4">
+            <div class="text-center max-w-700 mx-auto mb-5">
+                <span class="startup-badge mb-2">Knowledge Base</span>
+                <h2 class="display-5 text-white fw-bold mt-2">Frequently Asked Questions</h2>
+                <p class="text-muted">
+                    Everything you need to know about Aura X technology, meteorite authenticity, and fulfillment.
+                </p>
+            </div>
+
+            <div class="accordion startup-accordion max-w-800 mx-auto" id="auraFaq">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            How can Aura X offer a Tri-Axial Tourbillon for under $1,000?
+                        </button>
+                    </h3>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#auraFaq">
+                        <div class="accordion-body">
+                            Traditional Swiss watchmakers spend 80% of their retail price on boutique storefronts in Geneva and middleman distributor markups. We utilize 5-axis robotic laser micromachining for the titanium tourbillon cages, paired with direct-to-consumer online distribution, eliminating tens of thousands of dollars in traditional retail bloat.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How is the 4.5-billion-year-old Muonionalusta meteorite certified?
+                        </button>
+                    </h3>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#auraFaq">
+                        <div class="accordion-body">
+                            Every meteorite dial is verified through mass spectrometry at the Zurich Institute of Particle Physics. The Widmanstätten octahedrite crystalline structure cannot be synthetically produced on Earth — it requires an asteroid iron core to cool by 1°C per million years in space. Each watch comes with an astrophysical certificate of origin.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Does Aura X require daily charging like an Apple Watch?
+                        </button>
+                    </h3>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#auraFaq">
+                        <div class="accordion-body">
+                            No. Aura X is powered by a hybrid kinetic twin-barrel system. Natural movement from your wrist winds the mainsprings, delivering 60 days of continuous power reserve. It does not require nightly charging or disposable lithium batteries.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            What is the warranty and return policy?
+                        </button>
+                    </h3>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#auraFaq">
+                        <div class="accordion-body">
+                            All pre-orders come with a 30-day no-questions-asked money-back guarantee starting the day you receive your package. In addition, all models include a 3-year international hardware warranty covering movement regulation and manufacturing defects.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Startup Footer -->
+    <footer class="startup-footer py-5">
+        <div class="container py-4">
+            <div class="row g-4 justify-content-between">
+                <div class="col-lg-4">
+                    <a class="brand-logo text-decoration-none d-flex align-items-center mb-3" href="#">
+                        <span class="d-inline-flex align-items-center justify-content-center bg-primary rounded-3 text-white me-2" style="width: 28px; height: 28px; font-size: 0.9rem; background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;">
+                            <i class="bi bi-clock"></i>
+                        </span>
+                        AURA
+                    </a>
+                    <p class="text-muted small pe-lg-4">
+                        Aura Hardware Labs Inc. Building the next generation of deep-tech mechanical timepieces with space-grade materials, atomic regulation, and transparent pricing.
+                    </p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="pulse-dot"></span>
+                        <small class="text-muted" style="font-size: 0.8rem;">All Systems Operational • Batch 1 in Production</small>
+                    </div>
+                    <div class="d-flex gap-3 text-muted fs-5">
+                        <a href="#" class="footer-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="footer-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="#" class="footer-link" aria-label="Discord"><i class="bi bi-discord"></i></a>
+                        <a href="#" class="footer-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white small fw-bold mb-3">Product</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="#hero" class="footer-link">Aura X Overview</a></li>
+                        <li><a href="#bento" class="footer-link">Gyroscopic Tourbillon</a></li>
+                        <li><a href="#engineering" class="footer-link">Meteorite Dial</a></li>
+                        <li><a href="#engineering" class="footer-link">Acoustic Repeater</a></li>
+                        <li><a href="#pricing" class="footer-link">Pre-Order Editions</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white small fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="#hero" class="footer-link">About Aura Labs</a></li>
+                        <li><a href="#comparison" class="footer-link">Whitepaper</a></li>
+                        <li><a href="#faq" class="footer-link">Press Kit</a></li>
+                        <li><a href="#faq" class="footer-link">Careers (We're Hiring)</a></li>
+                        <li><a href="#checkout" class="footer-link">Investor Relations</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h6 class="text-white small fw-bold mb-3">Stay Updated</h6>
+                    <p class="text-muted small">Join 18,000+ engineers and horology collectors receiving weekly production updates.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control startup-input" placeholder="name@domain.com">
+                        <button class="btn btn-startup-primary px-3" type="button" aria-label="Subscribe">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-secondary border-opacity-25 my-4">
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center text-muted small">
+                <div>
+                    &copy; 2026 Aura Hardware Labs, Inc. Designed for Next-Gen Innovators.
+                </div>
+                <div class="d-flex gap-3 mt-2 mt-sm-0">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Security Dossier</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Interactive Product Finishes
+        const productConfigs = {
+            titanium: {
+                img: 'images/hero_watch.jpg',
+                accuracy: '3-AXIS',
+                dial: 'TITANIUM',
+                spec: '<i class="bi bi-cpu text-indigo me-1"></i> Calibre A-901 • Aerospace Titanium'
+            },
+            gold: {
+                img: 'images/movement_macro.jpg',
+                accuracy: '3-AXIS',
+                dial: '18K GOLD',
+                spec: '<i class="bi bi-cpu text-indigo me-1"></i> Calibre A-901 • 18K Honey Gold Bezel'
+            },
+            meteorite: {
+                img: 'images/celestial_dial.jpg',
+                accuracy: '3-AXIS',
+                dial: '4.5B YR',
+                spec: '<i class="bi bi-cpu text-indigo me-1"></i> Calibre A-901 • Cosmic Meteorite Dial'
+            }
+        };
+
+        function switchProductConfig(type) {
+            document.querySelectorAll('#hero .filter-pill').forEach(btn => btn.classList.remove('active'));
+            if (type === 'titanium') document.getElementById('btnPillTitanium').classList.add('active');
+            if (type === 'gold') document.getElementById('btnPillGold').classList.add('active');
+            if (type === 'meteorite') document.getElementById('btnPillMeteor').classList.add('active');
+
+            const conf = productConfigs[type];
+            document.getElementById('statDial').textContent = conf.dial;
+            document.getElementById('heroSpecPill').innerHTML = conf.spec;
+
+            const imgEl = document.getElementById('heroProductImage');
+            imgEl.style.opacity = '0.3';
+            imgEl.style.transform = 'scale(0.97)';
+            setTimeout(() => {
+                imgEl.src = conf.img;
+                imgEl.style.opacity = '1';
+                imgEl.style.transform = 'scale(1)';
+            }, 180);
+        }
+
+        // Interactive Westminster Minute Repeater Chimes (Web Audio API Bell Synthesis)
+        let isChiming = false;
+        function playWestminsterChimes() {
+            if (isChiming) return;
+            isChiming = true;
+
+            const soundbars = document.querySelectorAll('.soundwave-bar');
+            const statusText = document.getElementById('audioStatusText');
+            const audioIcon = document.getElementById('audioIcon');
+
+            soundbars.forEach(bar => bar.classList.add('playing'));
+            audioIcon.className = 'bi bi-volume-up-fill fs-6';
+            statusText.textContent = 'Playing 4 Cathedral Gongs in cadence...';
+
+            try {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                const audioCtx = new AudioContext();
+
+                // Frequencies for Westminster Chime (G#4, F#4, E4, B3)
+                const notes = [
+                    { freq: 415.30, time: 0.1 },  // G#4
+                    { freq: 369.99, time: 0.65 }, // F#4
+                    { freq: 329.63, time: 1.25 }, // E4
+                    { freq: 246.94, time: 1.85 }  // B3
+                ];
+
+                notes.forEach(note => {
+                    const osc = audioCtx.createOscillator();
+                    const gainNode = audioCtx.createGain();
+
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(note.freq, audioCtx.currentTime + note.time);
+
+                    gainNode.gain.setValueAtTime(0, audioCtx.currentTime + note.time);
+                    gainNode.gain.linearRampToValueAtTime(0.3, audioCtx.currentTime + note.time + 0.03);
+                    gainNode.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + note.time + 1.2);
+
+                    osc.connect(gainNode);
+                    gainNode.connect(audioCtx.destination);
+
+                    osc.start(audioCtx.currentTime + note.time);
+                    osc.stop(audioCtx.currentTime + note.time + 1.25);
+                });
+
+                setTimeout(() => {
+                    soundbars.forEach(bar => bar.classList.remove('playing'));
+                    audioIcon.className = 'bi bi-bell-fill fs-6';
+                    statusText.textContent = 'Cathedral Chime completed • 4 gongs tuned';
+                    isChiming = false;
+                }, 3100);
+
+            } catch(e) {
+                setTimeout(() => {
+                    soundbars.forEach(bar => bar.classList.remove('playing'));
+                    audioIcon.className = 'bi bi-bell-fill fs-6';
+                    statusText.textContent = 'Chimed 4 Cathedral Gongs';
+                    isChiming = false;
+                }, 1500);
+            }
+        }
+
+        // Live Swiss Chronometer Sweep Ticker
+        function updateLiveTicker() {
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString('en-US', { hour12: false }) + '.' + Math.floor(now.getMilliseconds() / 100);
+            const el = document.getElementById('liveTicker');
+            if (el) el.textContent = `${timeStr} (4.00 Hz • COSC)`;
+        }
+        setInterval(updateLiveTicker, 100);
+        updateLiveTicker();
+
+        // Bento Category Filter
+        function filterBento(cat, btn) {
+            document.querySelectorAll('#bento .filter-pill').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const items = document.querySelectorAll('.bento-item');
+            items.forEach(item => {
+                if (cat === 'all' || item.dataset.category === cat) {
+                    item.style.display = 'block';
+                    item.style.opacity = '1';
+                } else {
+                    item.style.display = 'none';
+                    item.style.opacity = '0';
+                }
+            });
+        }
+
+        // Pre-order Tier Selector from Pricing Cards
+        function selectTier(tierName, price) {
+            const selectEl = document.getElementById('selectedTierInput');
+            if (selectEl) {
+                for (let i = 0; i < selectEl.options.length; i++) {
+                    if (selectEl.options[i].value.includes(tierName)) {
+                        selectEl.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            const checkoutSec = document.getElementById('checkout');
+            if (checkoutSec) {
+                checkoutSec.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Handle Reservation Submission
+        function submitPreorder() {
+            const successAlert = document.getElementById('preorderSuccess');
+            const reserveBtn = document.getElementById('reserveBtn');
+            const codeSpan = document.getElementById('backerCodeSpan');
+            
+            reserveBtn.disabled = true;
+            reserveBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Securing Batch Allocation...';
+
+            const randomCode = 'AURA-' + Math.floor(1000 + Math.random() * 9000);
+            codeSpan.textContent = randomCode;
+
+            setTimeout(() => {
+                successAlert.classList.remove('d-none');
+                reserveBtn.innerHTML = '<i class="bi bi-check2-circle me-2"></i> Allocation Confirmed';
+                reserveBtn.classList.remove('btn-startup-primary');
+                reserveBtn.classList.add('btn-success');
+            }, 750);
+        }
+    </script>
+</body>
+</html>

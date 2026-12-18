@@ -1,0 +1,224 @@
+:root {
+    --bg-dark: #070709;
+    --card-surface: rgba(18, 18, 22, 0.7);
+    --card-border: rgba(255, 255, 255, 0.09);
+    --text-white: #f5f5f7;
+    --text-muted: #86868b;
+    --accent-cyan: #22d3ee;
+    --accent-blue: #3b82f6;
+    --font-heading: 'Space Grotesk', -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .brand-logo {
+    font-family: var(--font-heading);
+    letter-spacing: -0.04em;
+}
+
+/* Minimalist Apple/Nothing style frosted navbar */
+.minimal-nav {
+    background: rgba(7, 7, 9, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--card-border);
+    transition: background 0.3s ease;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    color: var(--text-muted) !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Hero Section */
+.hero-tag {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: var(--accent-cyan);
+    text-transform: uppercase;
+}
+
+.hero-product-img {
+    max-width: 520px;
+    width: 100%;
+    border-radius: 28px;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.8), 0 0 60px rgba(34, 211, 238, 0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero-product-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9), 0 0 80px rgba(34, 211, 238, 0.2);
+}
+
+/* Feature image card */
+.feature-img-card {
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    background: #0d0d12;
+}
+
+.feature-img {
+    width: 100%;
+    height: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-img-card:hover .feature-img {
+    transform: scale(1.04);
+}
+
+/* Spec Highlight Block */
+.spec-card {
+    background: var(--card-surface);
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    padding: 30px 24px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.spec-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(34, 211, 238, 0.35);
+}
+
+.spec-number {
+    font-family: var(--font-heading);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #ffffff;
+}
+
+/* Pricing / Comparison Cards */
+.tier-card {
+    background: var(--card-surface);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tier-card.featured {
+    border-color: rgba(34, 211, 238, 0.45);
+    background: linear-gradient(180deg, rgba(34, 211, 238, 0.06), rgba(18, 18, 22, 0.85));
+    box-shadow: 0 15px 45px rgba(34, 211, 238, 0.1);
+}
+
+.tier-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-cyan);
+}
+
+/* Specs Table */
+.spec-table-row {
+    border-bottom: 1px solid var(--card-border);
+    padding: 18px 0;
+}
+
+.spec-table-label {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Accordion Dark Styling */
+.accordion-item {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid var(--card-border) !important;
+}
+
+.accordion-button {
+    background: transparent !important;
+    color: #ffffff !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 22px 0;
+    box-shadow: none !important;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-body {
+    padding: 0 0 22px 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Buttons */
+.btn-apple-primary {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: 600;
+    border-radius: 99px;
+    padding: 12px 28px;
+    transition: all 0.2s ease;
+}
+
+.btn-apple-primary:hover {
+    background-color: #e5e5e7;
+    color: #000000;
+    transform: scale(1.02);
+}
+
+.btn-apple-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-weight: 600;
+    border-radius: 99px;
+    padding: 12px 28px;
+    transition: all 0.2s ease;
+}
+
+.btn-apple-outline:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid var(--card-border);
+    padding: 60px 0 30px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.footer-link {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+}

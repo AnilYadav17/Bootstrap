@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 14 - Bootstrap Tasks Portal</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8fafc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1e293b;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0d6efd, #084298);
+            color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 0 0 25px 25px;
+            box-shadow: 0 4px 20px rgba(13, 110, 253, 0.15);
+        }
+        .task-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .task-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+        .task-img-preview {
+            height: 150px;
+            object-fit: cover;
+            width: 100%;
+            border-bottom: 1px solid #edf2f7;
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header class="hero mb-5">
+        <div class="container">
+            <h1 class="fw-bold mb-2"><i class="bi bi-bootstrap-fill me-2"></i>Assignment 14</h1>
+            <p class="lead mb-0 text-white-50">Complete collection of 14 beginner-friendly Bootstrap & Web Layout Tasks</p>
+        </div>
+    </header>
+
+    
+    <main class="container mb-5">
+        <div class="row g-4">
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_01_Admin_Dashboard.jpeg" alt="Task 01" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-primary-subtle text-primary mb-2 align-self-start">Task 01</span>
+                        <h5 class="fw-bold">Admin Dashboard</h5>
+                        <p class="text-muted small flex-grow-1">Dark sidebar menu with 3 dashboard stat cards (Orders, Sales, Customers).</p>
+                        <a href="Task_01_Admin_Dashboard.html" target="_blank" class="btn btn-outline-primary btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_02_Login_Window.jpeg" alt="Task 02" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-warning-subtle text-warning mb-2 align-self-start">Task 02</span>
+                        <h5 class="fw-bold">Login Window</h5>
+                        <p class="text-muted small flex-grow-1">Translucent dark login window with office background and orange login button.</p>
+                        <a href="Task_02_Login_Window.html" target="_blank" class="btn btn-outline-warning btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_03_Sign_Up_Form.jpeg" alt="Task 03" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-info-subtle text-info mb-2 align-self-start">Task 03</span>
+                        <h5 class="fw-bold">Sign Up Form</h5>
+                        <p class="text-muted small flex-grow-1">Clean registration form with Username, Email, Password & Confirm Password.</p>
+                        <a href="Task_03_Sign_Up_Form.html" target="_blank" class="btn btn-outline-info btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_04_Music_World.jpeg" alt="Task 04" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-dark text-white mb-2 align-self-start">Task 04</span>
+                        <h5 class="fw-bold">Music World</h5>
+                        <p class="text-muted small flex-grow-1">Concert landing page with stylized dashed borders, pills navigation, and banner.</p>
+                        <a href="Task_04_Music_World.html" target="_blank" class="btn btn-outline-dark btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_05_School_Dashboard.jpeg" alt="Task 05" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-success-subtle text-success mb-2 align-self-start">Task 05</span>
+                        <h5 class="fw-bold">School Dashboard</h5>
+                        <p class="text-muted small flex-grow-1">Vibrant green sidebar with 2x2 grid stats for students, teachers, classes, and exams.</p>
+                        <a href="Task_05_School_Dashboard.html" target="_blank" class="btn btn-outline-success btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_06_Navigation_Bar.jpeg" alt="Task 06" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-secondary-subtle text-secondary mb-2 align-self-start">Task 06</span>
+                        <h5 class="fw-bold">Navigation Bar</h5>
+                        <p class="text-muted small flex-grow-1">Horizontal black navbar with vertical link dividers and orange accent underline.</p>
+                        <a href="Task_06_Navigation_Bar.html" target="_blank" class="btn btn-outline-secondary btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_07_Arch_Badges.jpeg" alt="Task 07" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-warning text-dark mb-2 align-self-start">Task 07</span>
+                        <h5 class="fw-bold">Arch Badges</h5>
+                        <p class="text-muted small flex-grow-1">Arched container with 3 stacked boxes (Red MCA, Yellow BCA, Green BBA).</p>
+                        <a href="Task_07_Arch_Badges.html" target="_blank" class="btn btn-outline-warning btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_08_Calculator.jpeg" alt="Task 08" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-info text-dark mb-2 align-self-start">Task 08</span>
+                        <h5 class="fw-bold">Calculator</h5>
+                        <p class="text-muted small flex-grow-1">Grey frame calculator with turquoise grid keys and functional screen.</p>
+                        <a href="Task_08_Calculator.html" target="_blank" class="btn btn-outline-info btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_09_Online_Exam_Layout1.jpeg" alt="Task 09" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-danger-subtle text-danger mb-2 align-self-start">Task 09</span>
+                        <h5 class="fw-bold">Online Exam Layout 1</h5>
+                        <p class="text-muted small flex-grow-1">Orange banner, teal horizontal navigation bar, and right red layout block.</p>
+                        <a href="Task_09_Online_Exam_Layout1.html" target="_blank" class="btn btn-outline-danger btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_10_Online_Exam_Layout2.jpeg" alt="Task 10" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-success-subtle text-success mb-2 align-self-start">Task 10</span>
+                        <h5 class="fw-bold">Online Exam Layout 2</h5>
+                        <p class="text-muted small flex-grow-1">Orange banner with vertical green sidebar buttons framed with red borders.</p>
+                        <a href="Task_10_Online_Exam_Layout2.html" target="_blank" class="btn btn-outline-success btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_11_Naukri_Udaan_Part1.jpeg" alt="Task 11" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-primary text-white mb-2 align-self-start">Task 11</span>
+                        <h5 class="fw-bold">Naukri Udaan (Part 1)</h5>
+                        <p class="text-muted small flex-grow-1">Navy navbar, Hindi search input bar, and 4 colored bottom-border cards.</p>
+                        <a href="Task_11_Naukri_Udaan_Part1.html" target="_blank" class="btn btn-outline-primary btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_12_Naukri_Udaan_Part2.jpeg" alt="Task 12" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-primary text-white mb-2 align-self-start">Task 12</span>
+                        <h5 class="fw-bold">Naukri Udaan (Part 2)</h5>
+                        <p class="text-muted small flex-grow-1">Includes top cards + dual-column list panels for Latest Jobs & Admit Cards.</p>
+                        <a href="Task_12_Naukri_Udaan_Part2.html" target="_blank" class="btn btn-outline-primary btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_13_Naukri_Udaan_Part3.jpeg" alt="Task 13" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-danger text-white mb-2 align-self-start">Task 13</span>
+                        <h5 class="fw-bold">Naukri Udaan (Part 3)</h5>
+                        <p class="text-muted small flex-grow-1">Full complete portal with newsletter subscription footer & social icons.</p>
+                        <a href="Task_13_Naukri_Udaan_Part3.html" target="_blank" class="btn btn-outline-danger btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="task-card">
+                    <img src="Task_14_Dropdown_Menu.jpeg" alt="Task 14" class="task-img-preview">
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <span class="badge bg-info-subtle text-info mb-2 align-self-start">Task 14</span>
+                        <h5 class="fw-bold">Dropdown Menu</h5>
+                        <p class="text-muted small flex-grow-1">Teal background, black navbar with orange active Product dropdown menu.</p>
+                        <a href="Task_14_Dropdown_Menu.html" target="_blank" class="btn btn-outline-info btn-sm w-100">Open Task &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
